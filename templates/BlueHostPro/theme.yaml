@@ -1,0 +1,27 @@
+---
+# BlueHostPro WHMCS Theme Configuration
+name: BlueHostPro
+author: BlueHostPro Team
+version: 1.0.0
+description: A modern, professional WHMCS theme for web hosting, VPS, dedicated server, domain registration, and cloud services companies. Built with a clean white-and-blue design language.
+parent: six
+compatibility: ">=8.0"
+order_form_template: bluehostpro
+mobile: true
+features:
+  - responsive_design
+  - mega_menu
+  - sticky_header
+  - domain_search
+  - multi_step_checkout
+  - product_comparison
+  - billing_cycle_selector
+  - promo_codes
+  - dark_text_on_white
+options:
+  primary_color: "#2563EB"
+  secondary_color: "#1D4ED8"
+  background_color: "#FFFFFF"
+  light_gray: "#F8FAFC"
+  border_color: "#E5E7EB"
+  text_color: "#111827"

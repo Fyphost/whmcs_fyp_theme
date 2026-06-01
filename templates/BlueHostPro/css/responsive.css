@@ -1,0 +1,157 @@
+/* =====================================================
+   BlueHostPro - Responsive Styles
+   Mobile-first refinements
+   ===================================================== */
+
+/* Tablets */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background: #fff;
+        border: 1px solid var(--bhp-border);
+        border-radius: var(--bhp-radius-lg);
+        padding: 1rem;
+        margin-top: 0.75rem;
+        box-shadow: var(--bhp-shadow-md);
+    }
+
+    .navbar-nav .nav-link { padding: 0.75rem 0.5rem !important; }
+
+    .megamenu {
+        width: 100% !important;
+        transform: none;
+        left: 0 !important;
+        position: static !important;
+        box-shadow: none;
+        border: 0;
+        padding: 0.5rem 0 !important;
+    }
+
+    .megamenu .row { margin: 0; }
+    .megamenu .col-md-3 { margin-bottom: 1rem; padding: 0; }
+    .megamenu-title { padding: 0; }
+
+    .navbar-nav .d-flex { margin-top: 0.75rem; flex-wrap: wrap; gap: 0.5rem; width: 100%; }
+    .navbar-nav .d-flex .btn { flex: 1; }
+
+    .client-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .client-sidebar {
+        position: static;
+        margin-bottom: 1.5rem;
+    }
+
+    .hero { padding: 3rem 0 2.5rem; }
+    .hero h1 { font-size: 2rem; }
+    .hero-stats { gap: 1.5rem; }
+
+    .section { padding: 3.5rem 0; }
+
+    .footer-cta-inner { padding: 2rem; }
+}
+
+/* Mobile */
+@media (max-width: 767.98px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.75rem; }
+    h2 { font-size: 1.5rem; }
+    h3 { font-size: 1.25rem; }
+
+    .topbar { display: none !important; }
+
+    .domain-search-form { flex-direction: column; }
+    .domain-search-form .form-control,
+    .domain-search-form .btn { width: 100%; flex: 1 1 100%; }
+
+    .pricing-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .pricing-card { padding: 1.5rem 1.25rem; }
+    .pricing-card .price-amount { font-size: 2.25rem; }
+
+    .billing-toggle { flex-wrap: wrap; }
+    .billing-toggle button { padding: 0.5rem 0.875rem; font-size: 0.8125rem; }
+
+    .domain-option-tabs { grid-template-columns: 1fr; }
+
+    .order-stepper { flex-wrap: wrap; gap: 0.5rem; }
+    .order-step { flex: 0 0 auto; }
+    .order-step:not(:last-child)::after { display: none; }
+
+    .cart-sidebar {
+        position: static;
+        margin-top: 1.5rem;
+    }
+
+    .footer-cta-inner { padding: 1.5rem; }
+    .footer-cta-inner h3 { font-size: 1.25rem; }
+
+    .auth-card { padding: 1.75rem 1.25rem; }
+
+    .order-complete-card { padding: 2rem 1.25rem; }
+
+    .table-responsive { border-radius: var(--bhp-radius-lg); border: 1px solid var(--bhp-border); }
+
+    .stat-card .stat-num { font-size: 2rem; }
+
+    .config-section { padding: 1.25rem 1rem; }
+
+    .cart-item { flex-wrap: wrap; }
+
+    .megamenu .row > [class*="col-"] { width: 100%; max-width: 100%; flex: 0 0 100%; }
+}
+
+/* Small phones */
+@media (max-width: 479.98px) {
+    .container { padding-left: 1rem; padding-right: 1rem; }
+    .hero { padding: 2.5rem 0 2rem; }
+    .hero h1 { font-size: 1.625rem; }
+    .hero p.lead { font-size: 1rem; }
+    .hero-stat .num { font-size: 1.5rem; }
+    .section { padding: 2.5rem 0; }
+    .section-title { font-size: 1.375rem; }
+
+    .navbar-brand img { height: 32px; }
+    .pricing-card { padding: 1.25rem; }
+
+    .cycle-picker { grid-template-columns: 1fr 1fr; }
+    .domain-option-tabs { gap: 0.5rem; }
+
+    .domain-result {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+}
+
+/* Large displays */
+@media (min-width: 1400px) {
+    .container { max-width: 1280px; }
+}
+
+/* Print */
+@media print {
+    .site-header, .site-footer, .topbar, .client-sidebar, .cart-sidebar, .footer-cta { display: none !important; }
+    body { background: #fff !important; }
+    .invoice-print { box-shadow: none !important; border: 1px solid #ddd !important; }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Focus visible (accessibility) */
+:focus-visible {
+    outline: 2px solid var(--bhp-primary);
+    outline-offset: 2px;
+}
+
+button:focus-visible, a:focus-visible, .btn:focus-visible {
+    outline: 2px solid var(--bhp-primary);
+    outline-offset: 2px;
+}

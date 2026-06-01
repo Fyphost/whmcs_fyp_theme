@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="220" height="48" role="img" aria-label="BlueHostPro">
+  <defs>
+    <linearGradient id="bhpGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <!-- Mark -->
+  <g>
+    <rect x="2" y="6" width="36" height="36" rx="9" fill="url(#bhpGrad)"/>
+    <path d="M11 15 H29 A4 4 0 0 1 33 19 V19 A4 4 0 0 1 29 23 H11 Z" fill="#FFFFFF" opacity="0.95"/>
+    <path d="M11 25 H29 A4 4 0 0 1 33 29 V29 A4 4 0 0 1 29 33 H11 Z" fill="#FFFFFF" opacity="0.78"/>
+    <circle cx="14.5" cy="19" r="1.6" fill="#1D4ED8"/>
+    <circle cx="14.5" cy="29" r="1.6" fill="#1D4ED8"/>
+  </g>
+  <!-- Wordmark -->
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+    <text x="48" y="30" font-size="20" font-weight="800" fill="#111827" letter-spacing="-0.5">BlueHost</text>
+    <text x="158" y="30" font-size="20" font-weight="800" fill="#2563EB" letter-spacing="-0.5">Pro</text>
+  </g>
+</svg>
